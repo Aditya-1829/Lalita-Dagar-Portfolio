@@ -1,0 +1,248 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<meta name="description" content="Teacher portfolio of Lalita Dagar - Computer & IT educator for Classes 1 to 10.">
+<title>Lalita Dagar | Computer & IT Teacher</title>
+<style>
+:root{
+  --primary:#5b5cf0;
+  --secondary:#00b8a9;
+  --dark:#111827;
+  --text:#374151;
+  --muted:#6b7280;
+  --light:#f5f7ff;
+  --white:#fff;
+  --shadow:0 15px 45px rgba(17,24,39,.10);
+}
+*{box-sizing:border-box;margin:0;padding:0;scroll-behavior:smooth}
+body{font-family:Arial,Helvetica,sans-serif;color:var(--text);background:#fff;line-height:1.6}
+nav{
+  position:fixed;top:0;left:0;width:100%;z-index:1000;
+  background:rgba(255,255,255,.92);backdrop-filter:blur(12px);
+  box-shadow:0 3px 18px rgba(0,0,0,.06)
+}
+.navbar{max-width:1100px;margin:auto;padding:15px 22px;display:flex;align-items:center;justify-content:space-between}
+.logo{font-size:21px;font-weight:800;color:var(--dark);text-decoration:none}
+.logo span{color:var(--primary)}
+.nav-links{display:flex;gap:22px;list-style:none}
+.nav-links a{text-decoration:none;color:var(--text);font-weight:600;font-size:14px}
+.nav-links a:hover{color:var(--primary)}
+.menu{display:none;border:0;background:none;font-size:25px;cursor:pointer}
+.hero{
+  min-height:100vh;padding:130px 22px 70px;
+  background:linear-gradient(135deg,#eef0ff 0%,#fff 55%,#e8fffb 100%);
+  display:flex;align-items:center
+}
+.hero-inner{max-width:1100px;margin:auto;width:100%;display:grid;grid-template-columns:1.2fr .8fr;gap:60px;align-items:center}
+.badge{display:inline-block;padding:8px 14px;border-radius:30px;background:#fff;color:var(--primary);font-weight:700;box-shadow:0 8px 25px rgba(91,92,240,.12);margin-bottom:18px}
+h1{font-size:clamp(42px,7vw,72px);line-height:1.05;color:var(--dark);margin-bottom:20px}
+h1 span{color:var(--primary)}
+.hero p{font-size:18px;color:var(--muted);max-width:650px;margin-bottom:30px}
+.buttons{display:flex;gap:14px;flex-wrap:wrap}
+.btn{display:inline-block;padding:13px 21px;border-radius:12px;text-decoration:none;font-weight:700;transition:.25s;cursor:pointer}
+.btn-primary{background:var(--primary);color:white;box-shadow:0 10px 25px rgba(91,92,240,.25)}
+.btn-primary:hover{transform:translateY(-3px)}
+.btn-outline{border:2px solid var(--primary);color:var(--primary);background:white}
+.btn-outline:hover{background:var(--primary);color:white}
+.hero-card{background:white;border-radius:28px;padding:35px;box-shadow:var(--shadow);text-align:center}
+.icon-circle{width:105px;height:105px;border-radius:50%;margin:0 auto 18px;background:linear-gradient(135deg,var(--primary),var(--secondary));display:grid;place-items:center;font-size:50px;color:white}
+.hero-card h2{color:var(--dark);margin-bottom:6px}
+.hero-card p{font-size:15px;margin:0}
+section{padding:90px 22px}
+.container{max-width:1100px;margin:auto}
+.section-title{text-align:center;margin-bottom:45px}
+.section-title h2{font-size:38px;color:var(--dark);margin-bottom:8px}
+.section-title p{color:var(--muted)}
+.about-grid{display:grid;grid-template-columns:1fr 1fr;gap:25px}
+.card{background:white;border-radius:20px;padding:28px;box-shadow:var(--shadow);border:1px solid #eef0f5}
+.card h3{color:var(--dark);margin-bottom:12px}
+.info-list{list-style:none}
+.info-list li{padding:11px 0;border-bottom:1px solid #eee}
+.info-list li:last-child{border-bottom:0}
+.info-list strong{color:var(--dark)}
+.skills{background:var(--light)}
+.skill-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:20px}
+.skill{padding:28px;border-radius:20px;background:white;box-shadow:var(--shadow);transition:.25s}
+.skill:hover{transform:translateY(-6px)}
+.skill .emoji{font-size:32px;margin-bottom:12px}
+.skill h3{color:var(--dark);margin-bottom:7px}
+.achievement{background:linear-gradient(135deg,#111827,#292e49);color:white;border-radius:25px;padding:45px;text-align:center;box-shadow:var(--shadow)}
+.achievement .trophy{font-size:55px}
+.achievement h2{font-size:32px;margin:10px 0}
+.method-grid{display:grid;grid-template-columns:repeat(2,1fr);gap:20px}
+.method{padding:25px;border-left:5px solid var(--primary);background:#fafaff;border-radius:14px}
+.method h3{color:var(--dark);margin-bottom:6px}
+.cta{background:linear-gradient(135deg,var(--primary),#7c4dff);color:white;text-align:center}
+.cta h2{font-size:38px;margin-bottom:12px}
+.cta p{max-width:650px;margin:0 auto 25px;opacity:.92}
+.cta .btn-outline{border-color:white;color:white;background:transparent}
+footer{background:#0f172a;color:#cbd5e1;text-align:center;padding:25px 15px}
+.top{position:fixed;right:18px;bottom:18px;width:45px;height:45px;border:0;border-radius:50%;background:var(--primary);color:#fff;font-size:20px;cursor:pointer;display:none;box-shadow:0 8px 20px rgba(0,0,0,.2)}
+@media(max-width:760px){
+  .menu{display:block}
+  .nav-links{display:none;position:absolute;top:62px;left:0;width:100%;background:white;padding:18px 22px;flex-direction:column;box-shadow:0 8px 20px rgba(0,0,0,.08)}
+  .nav-links.show{display:flex}
+  .hero-inner,.about-grid{grid-template-columns:1fr}
+  .hero-card{max-width:430px;margin:auto}
+  .skill-grid,.method-grid{grid-template-columns:1fr}
+  section{padding:70px 18px}
+  .section-title h2{font-size:31px}
+}
+</style>
+</head>
+<body>
+
+<nav>
+  <div class="navbar">
+    <a class="logo" href="#home">Lalita<span>.</span></a>
+    <button class="menu" onclick="toggleMenu()" aria-label="Open menu">☰</button>
+    <ul class="nav-links" id="navLinks">
+      <li><a href="#home" onclick="closeMenu()">Home</a></li>
+      <li><a href="#about" onclick="closeMenu()">About</a></li>
+      <li><a href="#subjects" onclick="closeMenu()">Teaching</a></li>
+      <li><a href="#achievement" onclick="closeMenu()">Achievement</a></li>
+      <li><a href="#contact" onclick="closeMenu()">Contact</a></li>
+    </ul>
+  </div>
+</nav>
+
+<header class="hero" id="home">
+  <div class="hero-inner">
+    <div>
+      <div class="badge">💻 Computer & IT Educator</div>
+      <h1>Teaching Technology,<br><span>Building Futures.</span></h1>
+      <p>Welcome to the professional portfolio of <strong>Lalita Dagar</strong>, a Computer & IT teacher focused on clear concepts, practical learning and making technology easy to understand.</p>
+      <div class="buttons">
+        <a class="btn btn-primary" href="#about">Explore Portfolio →</a>
+        <a class="btn btn-outline" href="#subjects">View Teaching</a>
+      </div>
+    </div>
+    <div class="hero-card">
+      <div class="icon-circle">💻</div>
+      <h2>Lalita Dagar</h2>
+      <p>Computer & IT Teacher</p>
+      <p>Classes 1–10 • TGT</p>
+    </div>
+  </div>
+</header>
+
+<section id="about">
+  <div class="container">
+    <div class="section-title">
+      <h2>About the Teacher</h2>
+      <p>Professional teaching profile</p>
+    </div>
+    <div class="about-grid">
+      <div class="card">
+        <h3>👩‍🏫 Professional Profile</h3>
+        <p>Lalita Dagar is a Computer & IT educator who believes that technology becomes easier when students understand concepts through simple explanations and practical learning.</p>
+      </div>
+      <div class="card">
+        <h3>📋 Quick Information</h3>
+        <ul class="info-list">
+          <li><strong>Name:</strong> Lalita Dagar</li>
+          <li><strong>Subject:</strong> Computer & IT</li>
+          <li><strong>Classes:</strong> 1 to 10</li>
+          <li><strong>Qualification:</strong> TGT</li>
+          <li><strong>Institution:</strong> Salwan Boys Sr. Sec. School</li>
+        </ul>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="skills" id="subjects">
+  <div class="container">
+    <div class="section-title">
+      <h2>Teaching Focus</h2>
+      <p>Learning designed around understanding and practice</p>
+    </div>
+    <div class="skill-grid">
+      <div class="skill">
+        <div class="emoji">💻</div>
+        <h3>Computer & IT</h3>
+        <p>Building strong foundations in computer and information technology.</p>
+      </div>
+      <div class="skill">
+        <div class="emoji">🎯</div>
+        <h3>Classes 1–10</h3>
+        <p>Teaching concepts in a student-friendly way across school levels.</p>
+      </div>
+      <div class="skill">
+        <div class="emoji">🛠️</div>
+        <h3>Practical Learning</h3>
+        <p>Connecting classroom concepts with hands-on and practical knowledge.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section id="achievement">
+  <div class="container">
+    <div class="achievement">
+      <div class="trophy">🏆</div>
+      <h2>Best Computer Teacher</h2>
+      <p>Recognised for making computer concepts simple, understandable and engaging for students.</p>
+    </div>
+  </div>
+</section>
+
+<section>
+  <div class="container">
+    <div class="section-title">
+      <h2>Teaching Methodology</h2>
+      <p>A simple approach to better learning</p>
+    </div>
+    <div class="method-grid">
+      <div class="method">
+        <h3>🧠 Easy-to-Understand Concepts</h3>
+        <p>Complex topics are explained in a simple and student-friendly manner.</p>
+      </div>
+      <div class="method">
+        <h3>🔧 More Practical Knowledge</h3>
+        <p>Students are encouraged to learn by doing and applying concepts practically.</p>
+      </div>
+      <div class="method">
+        <h3>📚 Strong Fundamentals</h3>
+        <p>Focus on understanding the basics before moving towards advanced concepts.</p>
+      </div>
+      <div class="method">
+        <h3>🚀 Future-Ready Learning</h3>
+        <p>Technology learning is connected with useful skills for the digital world.</p>
+      </div>
+    </div>
+  </div>
+</section>
+
+<section class="cta" id="contact">
+  <div class="container">
+    <h2>Learning Computer, Made Simple.</h2>
+    <p>A modern teaching approach focused on clear concepts and practical knowledge.</p>
+    <a class="btn btn-outline" href="#home">Back to Top ↑</a>
+  </div>
+</section>
+
+<footer>
+  <p>© 2026 Lalita Dagar • Computer & IT Teacher</p>
+  <p>Salwan Boys Sr. Sec. School</p>
+  <p style="margin-top:8px;">Website designed & developed by <strong style="color:#fff;">Aditya</strong> 💻</p>
+</footer>
+
+<button class="top" id="topBtn" onclick="window.scrollTo({top:0,behavior:'smooth'})" aria-label="Back to top">↑</button>
+
+<script>
+function toggleMenu(){
+  document.getElementById('navLinks').classList.toggle('show');
+}
+function closeMenu(){
+  document.getElementById('navLinks').classList.remove('show');
+}
+const topBtn=document.getElementById('topBtn');
+window.addEventListener('scroll',()=>{
+  topBtn.style.display=window.scrollY>400?'block':'none';
+});
+</script>
+</body>
+</html>
